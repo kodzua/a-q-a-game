@@ -1,0 +1,90 @@
+1/math/easy/what is the square root of 25?/5/12.5/5
+2/history/hard/which algerian leader was assassinated in 1957 by the french forces during the battle of algiers?/larbi ben mhidi
+3/computer science/easy/what is the main function of ram in a computer?/temporary data storage/temporary data storage/general data storage
+4/technology/medium/what year was the first iphone released?/2007/2007/2010/2005/2009
+5/geography/easy/what is the largest ocean on earth?/pacific ocean/pacific ocean/atlantic ocean
+6/chemistry/medium/what is the chemical symbol for water?/H2O/oxygen/H2O/CO2/H2O2
+7/sports/easy/how many players are on a standard soccer team?/11/11/12
+8/science/medium/what is the process by which plants make their own food?/photosynthesis/respiration/photosynthesis/fermentation/digestion
+9/history/easy/in which year did world war II end?/1945/1945/1950
+10/history/easy/who was the first president of the united states?/george washington/george washington/abraham lincoln
+11/computer science/medium/which programming language is known for its use in web development?/javascript/C++/javascript/python/ruby
+12/linguistics/hard/what is the most spoken native language in the world?/mandarin chinese
+13/geography/easy/what is the capital of france?/paris/paris/rome
+14/chemistry/medium/what is the chemical symbol for gold?/au/au/ag/fe/cu 
+15/geography/medium/what is the largest desert in the world?/antarctic desert/sahara/gobi/antarctic desert/arabian desert
+16/math/hard/what is the integral of 1|(1+x^2)?/arctan(x)
+17/computer science/medium/what is the time complexity of searching in an unsorted array?/O(n)/O(1)/O(logn)/O(n)/O(nlogn)
+18/math/medium/what is the derivative of sin(x)?/cos(x)/cos(x)/-sin(x)/-cos(x)/tan(x)
+19/geography/easy/what is the longest river in the world?/the nile/amazon/the nile
+20/physics/medium/what is the most abundant gas in earth's atmosphere?/nitrogen/oxygen/nitrogen/carbon dioxide/hydrogen
+21/geography/easy/what is the capital of japan?/tokyo/tokyo/seoul
+22/astronomy/easy/which planet is known as the red planet?/mars/venus/mars
+23/computer science/medium/which programming language is known as the "mother of all languages"?/C/python/java/assembly/C
+24/geography/medium/which continent is the largest by land area?/asia/north america/antarctica/asia/africa
+25/technology/hard/what does "HTTP" stand for in web addresses?/hypertext transfer protocol
+26/science/easy/water boils at what temperature (in celsius)?/100C/50C/100C
+27/technology/easy/what does USB stand for?/universal serial bus/unified system backup/universal serial bus
+28/biology/medium/what part of the cell contains genetic material?/nucleus/cytoplasm/ribosome/nucleus/mitochondria
+29/geography/medium/which country is home to the amazon rainforest?/brazil/canada/australia/russia/brazil
+30/history/medium/in which year did the berlin wall fall?/1989/1961/1975/1989/1991
+31/movies/easy/what is the name of the furry forest spirit in the movie "my neighbor totoro"?/totoro/totoro/no-face 
+32/physics/hard/what is the speed of light in a vacuum (in m.s^-1)?/299792458
+33/technology/easy/what symbol is used in email addresses?/@/@/#
+34/geography/easy/which continent is home to the amazon rainforest?/south america/south america/africa
+35/technology/medium/what does "CPU" stand for?/central processing unit/computer power utility/central programming utility/core performance unit/central processing unit
+36/biology/hard/what is the powerhouse of the cell?/mitochondria
+37/technology/hard/which company developed the first commercially successful graphical web browser?/netscape
+38/movies/easy/what is harry potter's owl named?/hedwig/hedwig/scabbers
+39/physics/easy/what force keeps us on the ground?/gravity/magnetism/gravity
+40/technology/hard/who is known as the father of modern computing?/alan turing
+41/chemistry/hard/what is the chemical element with the highest atomic number currently known?/oganesson
+42/geography/medium/what is the capital of australia?/canberra/melbourne/brisbane/canberra/sydney
+43/physics/medium/what is the unit of electrical resistance?/ohm/coulomb/volt/ohm/watt
+44/science/easy/what gas do plants absorb?/carbon dioxide/carbon dioxide/oxygen
+45/movies/hard/what is the name of the equation solved by dr. brand in the movie "interstellar" to enable humanity's survival?/gravity equation
+46/astronomy/easy/what is the largest planet in our solar system?/jupiter/jupiter/saturn 
+47/astronomy/medium/what is the name of our galaxy?/the milky way/the milky way/whirlpool/triangulum/andromeda
+48/movies/easy/what position does harry potter play on the gryffindor quidditch team?/seeker/seeker/chaser
+49/movies/easy/what is the name of the main character the ghibli movie "spirited away"?/chihiro/chihiro/howl
+50/literature/medium/what is the central theme explored in the book "no longer human"? (written by dazai osamu)/alienation/alienation/revenge/adventure/love
+51/history/medium/in which year did the titanic sink?/1912/1912/1905/1923/1941
+52/art/easy/who painted the mona lisa?/leonardo da vinci/leonardo da vinci/pablo picasso
+53/math/easy/what is the square root of 64?/8/9/8/7/6
+54/music/medium/how many strings does a standard violin have?/four/two/eight/four/six
+55/biology/easy/which organ in the human body is responsible for pumping blood?/heart/stomach/heart
+56/literature/medium/which of the following is a play by william shakespeare?/hamlet/moby dick/hamlet/pride and prejudice/the importance of being earnest
+57/math/hard/what is the value of pi to four decimal places?/3.1416
+58/music/medium/which of these instruments is a brass instrument?/trumpet/guitar/trumpet/flute/violin
+59/movies/easy/who directed the ghibli movie "spirited away?"/hayao miyazaki/hayao miyazaki/isao takahata
+60/sports/hard/who holds the record for the most olympic gold medals?/michael phelps
+61/sports/medium/how many players are on a standard basketball team?/5/8/7/6/5
+62/movies/easy/who played the role of iron man in the marvel cinematic universe?/robert downey jr/robert downey jr/chris evans
+63/history/easy/which ancient civilization built the pyramids of giza?/ancient egyptians/ancient indians/ancient egyptians
+64/science/medium/what is the hardest natural substance on earth?/diamond/quartz/iron/diamond/gold
+65/geography/medium/which country is known as the "land of the rising sun"?/japan/thailand/south korea/japan/china
+66/chemistry/medium/what type of bond is formed when electrons are shared between atoms?/covalent bond/metallic bond/hydrogen bond/covalent bond/ionic bond
+67/chemistry/hard/what is the ph of a neutral solution at 25C?/7
+68/geography/medium/what is the capital of canada?/ottawa/montreal/ottawa/vancouver/toronto
+69/chemistry/easy/which element is most commonly associated with the formation of acids?/hydrogen/hydrogen/oxygen
+70/chemistry/medium/which of the following elements is a noble gas?/argon/oxygen/chlorine/argon/nitrogen
+71/physics/medium/which scientist proposed the theory of relativity?/albert einstein/marie curie/nikola tesla/albert einstein/isaac newton
+72/music/easy/which band released the album "abbey road"?/the beatles/the beatles/the rolling stones
+73/geography/easy/the eiffel tower is located in which city?/paris/rome/paris
+74/astronomy/hard/which planet has the most moons?/saturn
+75/games/hard/what is the highest possible break in snooker?/147
+76/sports/easy/which sport uses a shuttlecock?/badminton/badminton/tennis
+77/games/hard/what was the first video game to feature mario?/donkey kong
+78/science/medium/what is the main component of the sun’s core?/hydrogen/helium/carbon/hydrogen/oxygen
+79/computer science/medium/which of these is not a programming language?/html/lua/html/java/python
+80/physics/easy/which fundamental force keeps planets in orbit around the sun?/gravitational force/gravitational force/electromagnetic force
+81/astronomy/medium/what type of galaxy is the milky way?/spiral/elliptical/irregular/spiral/ring
+82/computer science/easy/which symbol is used to terminate a statement in C?/;/;/:
+83/chemistry/hard/what is the name of the process in which a solid turns directly into a gas?/sublimation
+84/chemistry/medium/what is C6H12O6 commonly known as?/glucose/water/table salt/glucose/carbon dioxide
+85/literature/easy/in which language was the book "no longer human" written in?/japanese/japanese/chinese
+86/chemistry/hard/what is the chemical formula for ammonia?/NH3
+87/manga/easy/what is the supernatural trait of tomie in junji ito's manga "tomie"?/she can regenerate from any injury/she can regenerate from any injury/she can read minds
+88/biology/medium/what is the function of red blood cells?/carry oxygen/digest food/carry oxygen/fight infections/produce hormones
+89/music/medium/who composed the famous classical piece "the four seasons?"?/antonio vivaldi/johann sebastian bach/ludwig van beethoven/wolfgang amadeus mozart/antonio vivaldi
+90/manga/easy/what is the name of the cursed girl in junji ito's manga "tomie?"/tomie/tomie/mari
